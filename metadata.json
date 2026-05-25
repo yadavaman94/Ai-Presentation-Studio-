@@ -1,0 +1,6 @@
+{
+  "name": "AI Presentation Slides Maker",
+  "description": "Generate beautiful presentation slides using AI, choose distinct design templates, edit and customize slide layouts, and seamlessly export to PowerPoint (pptx) and PDF formats.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
